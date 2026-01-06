@@ -1,5 +1,9 @@
+
+# first work.
 git init
+#second work.
 git add .
+
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/nowrinsc/My-first-github-work.git
